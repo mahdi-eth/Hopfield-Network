@@ -30,18 +30,20 @@ The examples print recall outcomes for the selected patterns and compare their e
 
 ## Usage
 
+Use Python 3.10 with the pinned dependencies.
+
 `ash
 # Install dependencies
 pip install -r requirements.txt
 
 # Run basic test
-python examples/simple_test.py
+python -X utf8 examples/simple_test.py
 
 # Full analysis
-python examples/demo.py
+python -X utf8 examples/demo.py
 
 # Energy landscape analysis
-python examples/energy_analysis.py
+python -X utf8 examples/energy_analysis.py
 ```
 
 ## Technical Details
